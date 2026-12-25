@@ -45,7 +45,7 @@ It includes open-source libraries, each under its own licence (see their notices
     <button type="button" id="film-1" class="seg-btn" aria-pressed="false" title="Second film of the same person, for example after treatment (2)">T2</button>
     <button type="button" id="btn-compare" class="seg-btn" aria-pressed="false" disabled>Compare</button>
   </div>
-  <span class="help" tabindex="0" role="note" aria-label="Help">?<span class="help-pop" id="films-help">T1 and T2 hold two radiographs of the same person, for example before and after treatment. Trace each one, then Compare superimposes the two tracings and lists the change in every measurement. For one radiograph, stay on T1.</span></span>
+  <span class="help" tabindex="0" role="note" aria-label="Help">?<span class="help-pop" id="films-help">T1 and T2 hold two radiographs of the same person, for example before and after treatment. Trace each one, then Compare superimposes the two as line drawings and lists the change in every measurement. The drawings are made from the landmarks (S–N registered at Sella), with standard tooth shapes: a landmark superimposition, not a structural one. For one radiograph, stay on T1.</span></span>
   <label class="field">Name <input type="text" id="in-label" class="wide-input" maxlength="60" placeholder="for the printout" autocomplete="off" spellcheck="false"></label>
   <label class="field">Date of birth <input type="date" id="in-dob" class="date-input" autocomplete="off"></label>
   <div class="seg" role="group" aria-label="Sex">
@@ -92,12 +92,16 @@ It includes open-source libraries, each under its own licence (see their notices
         <button type="button" id="btn-page-next" class="btn small" aria-label="Next page">&rsaquo;</button>
       </div>
       <details class="menu film-only" id="image-menu">
-        <summary title="Brightness, contrast and invert">Image</summary>
+        <summary title="Rotate, brightness, contrast and invert">Image</summary>
         <div class="menu-box">
           <label class="tool-slider">Brightness <input type="range" id="in-brightness" min="40" max="220" value="100"></label>
           <label class="tool-slider">Contrast <input type="range" id="in-contrast" min="40" max="260" value="100"></label>
           <label class="tool-check"><input type="checkbox" id="in-invert"> Invert</label>
-          <div class="menu-actions"><button type="button" class="btn small" id="image-reset">Reset</button></div>
+          <div class="menu-actions">
+            <button type="button" class="btn small" id="turn-left" title="Turn the image a quarter turn anticlockwise, with its points">Rotate left</button>
+            <button type="button" class="btn small" id="turn-right" title="Turn the image a quarter turn clockwise, with its points">Rotate right</button>
+            <button type="button" class="btn small" id="image-reset" title="Brightness, contrast and invert back to normal">Reset</button>
+          </div>
         </div>
       </details>
       <details class="menu film-only" id="lines-menu">
@@ -242,6 +246,7 @@ It includes open-source libraries, each under its own licence (see their notices
 <script src="formats.js"></script>
 <script src="report.js"></script>
 <script src="compare.js"></script>
+<script src="tracing.js"></script>
 <script src="detect.js"></script>
 <script src="ruler.js"></script>
 <script src="profile.js"></script>
