@@ -167,6 +167,8 @@ kbd { font: 12px var(--font-num); background: var(--panel-2); border: 1px solid 
 body.comparing .work { grid-template-columns: minmax(0, 1fr) 488px; }
 body.comparing .side-landmarks, body.comparing .film-only, body.comparing #pdf-pager, body.comparing .cvm-bar, body.comparing .prompt { display: none; }
 body.comparing.wide .work { grid-template-columns: minmax(0, 1fr); }
+.cmp-only { display: none; }
+body.comparing .tool-check.cmp-only:not([hidden]), body.comparing .tool-slider.cmp-only:not([hidden]) { display: inline-flex; }
 .cmp-legend { display: none; }
 body.comparing .cmp-legend {
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; position: absolute; left: 14px; top: 14px; max-width: calc(100% - 28px);
